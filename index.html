@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jujutsu Store — Mangás Oficiais</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  
+  <header class="cabecalho-site">
+    <div class="cabecalho-conteudo">
+      <div class="marca">
+        <div class="marca-icone">⚡</div>
+        <div class="marca-texto">
+          <div class="marca-titulo">Jujutsu Store</div>
+          <div class="marca-sub">Mangás Oficiais</div>
+        </div>
+      </div>
+
+      <nav class="navegacao">
+        <a href="#">Volumes</a>
+        <a href="#">Coleções</a>
+        <a href="#">Novidades</a>
+      </nav>
+
+      <button class="botao-carrinho" aria-label="Carrinho">🛒 Carrinho</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-slider">
+      <div class="hero-slide active">
+        <div class="hero-left">
+          <span class="badge">Em Destaque</span>
+          <h1>Volume 14 - Disponível Agora!</h1>
+          <p class="muted">A batalha mais épica da série — garanta já seu exemplar.</p>
+          <a class="btn-primary" href="#colecao">Ver Coleção</a>
+        </div>
+        <div class="hero-right">
+          <div class="cover-card">
+            <img src="imagens/vol14-2.jpg" alt="Volume 14" />
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <div class="hero-left">
+          <span class="badge">Em Destaque</span>
+          <h1>Coleção Completa</h1>
+          <p class="muted">Todos os volumes em um só lugar.<br>Impressão de alta qualidade e capa flexível para melhor manuseio.</p>
+          <a class="btn-primary" href="#colecao">Ver Coleção</a>
+        </div>
+        <div class="hero-right">
+          <div class="cover-card">
+            <img src="imagens/colecao.jpg" alt="Coleção Completa" />
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-slide">
+        <div class="hero-left">
+          <span class="badge">Em Destaque</span>
+          <h1>Novidades Semanais</h1>
+          <p class="muted">Sempre atualizando nosso catálogo.</p>
+          <a class="btn-primary" href="#colecao">Ver Coleção</a>
+        </div>
+        <div class="hero-right">
+          <div class="cover-card">
+            <img src="imagens/vol20-2.jpg" alt="Volume 20" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-controls">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+    </div>
+  </section>
+
+  <section class="produtos" id="colecao">
+    <h2>Volumes em Destaque</h2>
+    <p class="subtitulo">Descubra os volumes mais populares de Jujutsu Kaisen</p>
+
+    <div class="grade-produtos">
+      <article class="cartao-produto">
+        <div class="imagem-produto">
+          <img src="imagens/vol21.jpg" alt="Vol 21" />
+          <span class="tag em-estoque">Em Estoque</span>
+        </div>
+        <div class="corpo-produto">
+          <h3>Jujutsu Kaisen Vol. 21</h3>
+          <p class="descricao">
+            O confronto decisivo entre Gojo e Sukuna atinge seu clímax em intensas batalhas.
+          </p>
+          <div class="rodape-produto">
+            <div class="preco">
+              R$ 26,90 <small class="preco-antigo">R$ 31,90</small>
+            </div>
+            <button class="botao-carrinho" onclick="adicionarCarrinho('Jujutsu Kaisen Vol. 21')">
+              Adicionar ao Carrinho
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="cartao-produto">
+        <div class="imagem-produto">
+          <img src="imagens/vol20.jpg" alt="Vol 20" />
+          <span class="tag em-estoque">Em Estoque</span>
+        </div>
+        <div class="corpo-produto">
+          <h3>Jujutsu Kaisen Vol. 20</h3>
+          <p class="descricao">
+            Sukuna desperta em sua forma completa. A batalha épica da série está apenas começando.
+          </p>
+          <div class="rodape-produto">
+            <div class="preco">
+              R$ 26,90 <small class="preco-antigo">R$ 31,90</small>
+            </div>
+            <button class="botao-carrinho" onclick="adicionarCarrinho('Jujutsu Kaisen Vol. 20')">
+              Adicionar ao Carrinho
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="cartao-produto">
+        <div class="imagem-produto">
+          <img src="imagens/vol8.jpg" alt="Vol 8" />
+          <span class="tag em-estoque">Em Estoque</span>
+        </div>
+        <div class="corpo-produto">
+          <h3>Jujutsu Kaisen Vol. 8</h3>
+          <p class="descricao">
+            O Festival de Trocas de Kyoto chega ao fim com revelações chocantes no mundo dos feiticeiros.
+          </p>
+          <div class="rodape-produto">
+            <div class="preco">
+              R$ 22,90 <small class="preco-antigo">R$ 27,90</small>
+            </div>
+            <button class="botao-carrinho" onclick="adicionarCarrinho('Jujutsu Kaisen Vol. 8')">
+              Adicionar ao Carrinho
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="cartao-produto">
+        <div class="imagem-produto">
+          <img src="imagens/vol14.jpg" alt="Vol 14" />
+          <span class="tag em-estoque">Em Estoque</span>
+        </div>
+        <div class="corpo-produto">
+          <h3>Jujutsu Kaisen Vol. 14</h3>
+          <p class="descricao">
+            A batalha final contra Sukuna se intensifica! Yuji e seus amigos enfrentam o rei das maldições.
+          </p> 
+          <div class="rodape-produto">
+            <div class="preco">
+              R$ 24,90 <small class="preco-antigo">R$ 29,90</small>
+            </div>
+            <button class="botao-carrinho" onclick="adicionarCarrinho('Jujutsu Kaisen Vol. 14')">
+              Adicionar ao Carrinho
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

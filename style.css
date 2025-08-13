@@ -1,0 +1,349 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html,
+body {
+  height: 100%;
+}
+
+:root {
+  --bg-1: #0b0510;
+  --bg-2: #2b0d3a;
+  --accent-pink: #ff3aa6;
+  --accent-darkpink: #ac0a68b2;
+  --accent-blue: #00bcd4;
+  --muted: #cfc6d8;
+  --card-bg: rgba(255, 255, 255, 0.03);
+  --glass: rgba(255, 255, 255, 0.04);
+}
+
+body {
+  font-family: "Inter", "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #1a0425 0%, #2d1b40 25%, #4a1558 50%, #2d1b40 75%, #1a0425 100%);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.cabecalho-site {
+  background-color: rgba(0, 0, 0, 0.2);
+  padding: 18px 24px;
+  border-bottom: 1px solid var(--accent-darkpink);
+  border-image-slice: 1; 
+}
+.cabecalho-conteudo {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.marca-icone {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--accent-pink), #8b2dff);
+  font-weight: 700;
+  font-size: 20px;
+  box-shadow: 0 6px 18px rgba(139, 45, 255, 0.25);
+}
+.marca-titulo {
+  font-weight: 700;
+  font-size: 18px;
+}
+.marca-sub {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.navegacao {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-left: auto;
+}
+.navegacao a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: none;
+  font-size: 15px;
+  opacity: 0.9;
+}
+.botao-carrinho {
+  background: linear-gradient(90deg, #ff6aa0, #8b2dff);
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(139, 45, 255, 0.18);
+}
+
+.hero {
+  max-width: 1100px;
+  margin: 28px auto 81px;
+  position: relative;
+  padding: 0 24px;
+}
+
+.hero-slider {
+  display: block;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  transition: none;
+}
+
+.hero-slide {
+  gap: 28px;
+  align-items: center;
+  padding: 34px;
+  min-height: 220px;
+  background: linear-gradient(45deg, rgba(88,28,135,0.5), rgba(157,23,77,0.5));
+  border-radius: 14px;
+  display: none;
+}
+
+.hero-slide.active {
+  display: flex;
+  animation: fadeSlide 0.6s ease-in-out;
+}
+
+.hero-left {
+  flex: 1;
+  text-align: left;
+}
+
+.badge {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--accent-blue), var(--accent-pink));
+  color: #051018;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 16px;
+}
+
+.hero-left h1 {
+  font-size: 40px;
+  line-height: 1.02;
+  margin-bottom: 10px;
+  letter-spacing: -1px;
+}
+
+.muted {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.btn-primary {
+  display: inline-block;
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #ff6aa0, #8b2dff);
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  box-shadow: 0 10px 30px rgba(139, 45, 255, 0.14);
+}
+
+.hero-right {
+  width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.cover-card {
+  width: 220px;
+  height: 300px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--card-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.cover-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.produtos {
+  max-width: 1100px;
+  margin: 60px auto 36px;
+  padding: 0 24px 60px;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-size: 32px;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  color: var(--muted);
+  margin-bottom: 22px;
+}
+
+
+.grade-produtos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.cartao-produto {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.02),
+    rgba(255, 255, 255, 0.01)
+  );
+  border-radius: 14px;
+  padding: 14px;
+  text-align: left;
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.03);
+}
+.imagem-produto {
+  width: 160px;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.imagem-produto img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 12px;
+}
+.em-estoque {
+  background: #00c2fd;
+  color: #042715;
+  box-shadow: 0 6px 12px rgba(24, 201, 122, 0.12);
+}
+
+.corpo-produto h3 {
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+.descricao {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 99px;
+}
+.rodape-produto {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+.preco {
+  font-weight: 800;
+  color: var(--accent-pink);
+}
+.preco-antigo {
+  color: rgba(255, 255, 255, 0.35);
+  font-weight: 600;
+  margin-left: 6px;
+  font-size: 13px;
+}
+
+.botao-carrinho {
+  background: linear-gradient(90deg, #ff6aa0, #8b2dff);
+  color: white;
+  border: none;
+  padding: 9px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  transition: transform 0.15s ease;
+}
+.botao-carrinho:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(139, 45, 255, 0.12);
+}
+
+/* responsivo */
+@media (max-width: 900px) {
+  .grade-produtos {
+    grid-template-columns: 1fr;
+  }
+  .hero-slide {
+    flex-direction: column-reverse;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+    padding: 22px;
+  }
+  .hero-left h1 {
+    font-size: 28px;
+  }
+  .hero-right {
+    width: 100%;
+  }
+  .cover-card {
+    width: 260px;
+    height: 340px;
+  }
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.hero-controls {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.dot.active {
+  background: white;
+}
+
+
